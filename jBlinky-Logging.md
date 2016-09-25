@@ -26,6 +26,20 @@ If you want to get `DEBUG` level logs, you can set a properties file with the `o
 ```
 Here's the [SLF4J Simple Logger documentation](http://www.slf4j.org/api/org/slf4j/impl/SimpleLogger.html) if you need more details.
 
+## LogBack, Log4J, Log4J2
+
+I am not going to go in super detail on how to setup `LogBack`, `Log4J` or `Log4J2`, the interwebs already has plenty of tutorials and discussions on such matter. The only important thing to know is that for some of them you require the _connector_ between SLF4J and your Logger. 
+
+For example, if you are using Log4J you need this dependency:
+
+```xml
+<dependency>
+    <groupId>org.slf4j</groupId>
+    <artifactId>log4j-over-slf4j</artifactId>
+    <version>ADD_LATEST_VERSION_HERE</version>
+</dependency>
+```
+
 ## Using Spring Boot?
 
 If you are using Spring Boot, you only require the `spring-boot-starter-logging` library but chances are, it is most probably already a transitive dependency upon your project's Spring Boot dependencies (if you have `spring-boot-starter` or `spring-boot-starter-web` as dependencies, you have it furrr sure).
@@ -38,4 +52,4 @@ But if for some reason you don't have it, just add it:
     <artifactId>spring-boot-starter-logging</artifactId>
 </dependency>
 ```
-NOTE: I didn't added the version in there, I am assuming that your project is maven configured and the parent is `spring-boot-starter-parent`, if that's not the case, just add the version you are using for all your other spring boot stuff.
+**NOTE:** I didn't added the version in there, I am assuming that your project is maven configured and the parent is `spring-boot-starter-parent`, if that's not the case, just add the version you are using for all your other spring boot stuff.
