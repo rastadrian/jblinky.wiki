@@ -1,8 +1,8 @@
-jBlinky delegates the logging implementation to your application through the SLF4J Logging facade.
+jBlinky delegates the logging implementation to your application through the **SLF4J Logging facade**.
 
 In order for jBlinky to spit logs, you first need to have a Logging framework already implemented and configured in your application. SLF4J supports a bunch of Logging frameworks and integrating your Logging framework to SLF4J is usually a matter of adding a dependency to the project.
 
-If you are not very familiar with SLF4J or Logging frameworks, I recommend you reading the [SLF4J Documentation](http://www.slf4j.org/docs.html). If you are in the business of choosing a Logging framework, it is always a very subjective and usually not-so-fun thing, people have their arguments, pros and cons, probably google can help you start.
+**NOTE:** If you are not very familiar with SLF4J or Logging frameworks, I recommend you reading the [SLF4J Documentation](http://www.slf4j.org/docs.html). If you are in the business of choosing a Logging framework, it is always a very subjective and usually not-so-fun thing, people have their arguments, pros and cons, probably google can help you start.
 
 ## Simple Logging
 
