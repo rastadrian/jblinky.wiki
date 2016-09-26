@@ -41,7 +41,7 @@ The jBlinky lights provide an orchestrated process called **Probe Verification**
 jBlinky provides two Probe implementations:
 
 * `CCTrayProbe` - It fetches a Cruise Control Tray from a CI Server (like Jenkins) and verifies that the jobs are in a successful state. You can filter the jobs to make more specific verifications.
-* `TimeAlarmProbe` - It will verify the current time and if it matches the Probe's alarm time, it will trigger an IN_PROGRESS (usually yellow) notification.
+* `TimeAlarmProbe` - It will verify the current time and if it matches the Probe's alarm time, it will trigger an `IN_PROGRESS` (usually yellow) notification.
 
 For more detailed information on the Probes and how to write and use your own, please go to the [[Probes page|Probes]].
 
