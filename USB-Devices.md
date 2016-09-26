@@ -1,4 +1,8 @@
-This pages covers the specifications and support of physical USB lights.
+## USB Device Support
+jBlinky currently supports this lights:
+
+* [Delcom Gen2 Usb Light](https://www.delcomproducts.com/productdetails.asp?productnum=904008)
+* [DreamCheeky WebMail Notifier](http://dreamcheeky.com/webmail-notifier)
 
 ## USB Device Specifications
 
