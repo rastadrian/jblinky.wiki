@@ -1,0 +1,1 @@
+This pages covers different usages of the jBlinky library and explains the functionality of the lights.
