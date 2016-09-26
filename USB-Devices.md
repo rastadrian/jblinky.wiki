@@ -1,0 +1,1 @@
+This pages covers the specifications and support of physical USB lights.
