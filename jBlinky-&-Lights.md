@@ -2,6 +2,49 @@ This pages covers different usages of the jBlinky library and explains the funct
 
 ## Lights
 
+### Use Cases
+
+#### Multiple lights for the same Probes
+Assuming that you have two lights connected and 4 different probes, you are required to monitor the same probes on both lights:
+
+```java
+//all lights should verify the same probes
+Probe probe1 = new FooProbe();
+Probe probe2 = new BarProbe();
+Probe probe3 = new FooBarProbe();
+Probe probe4 = new FooBarBazProbe();
+
+List<Light> lights = new JBlinky(probe1, probe2, probe3, probe4).getLights();
+Light light1 = lights.get(0);
+Light light2 = lights.get(1);
+
+new Thread(light1::verifyProbes).start();
+new Thread(light2::verifyProbes).start();
+```
+
+The jBlinky constructor allows you to provide all the probes and it assigns them to the lights upon discovery.
+
+#### Multiple lights with different Probes
+Assuming that you have two lights and 4 different probes and it is required that the first light monitors the first two probes and the second light the last 2 probes:
+
+```java
+//probe1 & probe2 should be monitored by light1
+Probe probe1 = new FooProbe();
+Probe probe2 = new BarProbe();
+
+//probe3 & probe4 should be monitored by light2
+Probe probe3 = new FooBarProbe();
+Probe probe4 = new FooBarBazProbe();
+
+List<Light> lights = new JBlinky().getLights();
+Light light1 = lights.get(0);
+Light light2 = lights.get(1);
+
+new Thread(() -> light1.verifyProbes(probe1, probe2)).start();
+new Thread(() -> light2.verifyProbes(probe3, probe4)).start();
+```
+**NOTE:** This also assumes that spawning new `Thread`s is allowed in your application.
+
 ### Probe Verification
 
 ```java
