@@ -44,6 +44,16 @@ public class FooBarLight extends UsbLight {
     ...
 }
 ```
+To actually communicate with the device, it is recommended that you use the UsbCommunicationHandle. To do so, just call the protected method `sendMessage(byte[])` that is provided to your `UsbLight`.
+
+```java
+@Override
+public void success() {
+    byte[] message = //the required message to turn the light green
+    sendMessage(message);
+}
+```
+This allows flexibility, so if a different USB communications handler library is implemented, the lights communication is routed to it automatically.
 
 ### Using your own USB Light specifications
 
