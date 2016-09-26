@@ -41,6 +41,6 @@ Probe probe = new TimeAlarmProbe(17, 0, "Time to go home!"); //will turn yellow 
 new JBlinky().getLight().verifyProbes(probe);
 ```
 
-**NOTE:** If you have a very big amount of probes (more than ~60) to be verified by that light, you could potentially take more than the minute of your Time Alarm and it could potentially skip the trigger.
+**NOTE:** If you have a very big amount of probes (more than ~60) to be verified by that light, you could potentially take more than the minute of your Probe's time and skip the trigger.
 
 **NOTE:** This probe uses `org.springframework:spring-web` for the network communication.
