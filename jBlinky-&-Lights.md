@@ -10,7 +10,7 @@ You would just need to implement the `UsbCommunicationHandle` interface and prov
 ```java
 UsbCommunicationHandle usbCommHandle = new MyOwnUsbHandle();
 Light light = new JBlinky(usbCommHandle).getLight();
-light.success(); // turn green!
+light.success(); // turn green on your own terms!
 ```
 
 ## Lights
