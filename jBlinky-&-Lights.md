@@ -50,7 +50,7 @@ new Thread(() -> light2.verifyProbes(probe3, probe4)).start();
 new JBlinky().getLight().verifyProbes(probe1, probe2, probe3, ...);
 ```
 
-The Probe Verification process is an indefinitely running scheduled task that iterates through the light's Probes and performs the Probe's `verify()` method on them. Every Probe has to return a `Status` report, which includes the Probe's current `State`. 
+The Probe Verification process is an indefinitely running scheduled task that iterates through the light's assigned Probes and performs the Probe's `verify()` method on them. Every Probe has to return a `Status` report, which includes the Probe's current `State`. 
 
 * If the Probe's state is `SUCCESS`, the process continues to the next Probe. 
 * If a Probe returns a `WARNING` or `IN_PROGRESS` state, it will stay and re-verify the Probe 3 times, if the Probe is still on one of those states at the third attempt, the process will move on and continue to the next Probe. 
