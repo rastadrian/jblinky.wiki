@@ -3,6 +3,8 @@ This pages covers different usages of the jBlinky library and explains the funct
 
 ### USB Communication Handle
 
+The USB Communication Handle is the component that performs the native USB data transfer between the Java Runtime and the physical computer.
+
 By default, jBlinky uses the [usb4java](http://usb4java.org/quickstart/libusb.html) as the USB communication handler (the project's class is `LibUsbHandle`), this is interfaced however and it can be overriden to implement your own USB communication handle.
 
 You would just need to implement the `UsbCommunicationHandle` interface and provide it as a parameter on the jBlinky's constructor.
