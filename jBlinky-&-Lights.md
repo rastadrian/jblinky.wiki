@@ -1,4 +1,4 @@
-This pages covers different usages of the jBlinky library and explains the functionality of the lights.
+This pages covers different top-level configurations of the jBlinky library and explains usage and functionality of the lights.
 ## JBlinky
 
 ### USB Communication Handle
