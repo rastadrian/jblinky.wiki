@@ -2,7 +2,7 @@ Welcome to the jBlinky wiki!
 
 ## jBlinky
 
-**jBlinky** is a library that allows you to easily set up a CI build light. It uses the [usb4java](http://usb4java.org/quickstart/libusb.html) as the USB communication handler by default (although it can be overridden!). It allows access to the lights so you can manually handle them and also provides a small orchestration process called [[Probe Verification|jBlinky-&-Lights#probe-verification]].
+**jBlinky** is a library that allows you to easily set up a CI build light. It uses the [usb4java](http://usb4java.org/quickstart/libusb.html) as the USB communication handler by default (although [[it can be overridden!|jBlinky-&-Lights#usb-communication-handle]]). It allows access to the lights so you can manually handle them and also provides a small orchestration process called [[Probe Verification|jBlinky-&-Lights#probe-verification]].
 
 _Access the lights and do your own logic:_
 ```java
