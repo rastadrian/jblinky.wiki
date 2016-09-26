@@ -15,11 +15,10 @@ Probe probe3 = new FooBarProbe();
 Probe probe4 = new FooBarBazProbe();
 
 List<Light> lights = new JBlinky(probe1, probe2, probe3, probe4).getLights();
-Light light1 = lights.get(0);
-Light light2 = lights.get(1);
 
-new Thread(light1::verifyProbes).start();
-new Thread(light2::verifyProbes).start();
+for (Light light : lights) {
+    new Thread(light::verifyProbes).start();
+}
 ```
 
 The jBlinky constructor allows you to provide all the probes and it assigns them to the lights upon discovery.
