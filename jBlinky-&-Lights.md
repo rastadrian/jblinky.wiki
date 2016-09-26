@@ -20,6 +20,7 @@ for (Light light : lights) {
     new Thread(light::verifyProbes).start();
 }
 ```
+**NOTE:** This also assumes that spawning new `Thread`s is allowed in your application.
 
 The jBlinky constructor allows you to provide all the probes and it assigns them to the lights upon discovery.
 
