@@ -13,6 +13,7 @@ if(success) {
 } else {
     light.failure();
 }
+light.off();
 ```
 
 _Provide probes to the light and let the light monitor the probes indefinitely:_
