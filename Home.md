@@ -30,15 +30,34 @@ TimeAlarmProbe probe2 = new TimeAlarmProbe(17, 0, "Time to go home!");
 light.verifyProbes(probe1, probe2);
 ```
 
+For more details and ways of using jBlinky and Lights, please go to the [[jBlinky & Lights page|jBlinky-&-Lights]].
 ## Probes
 
+The jBlinky lights provide an orchestrated process called **Probe Verification**, which allows you to indefinitely monitor different Probes. 
+
+**Probes** are small components that verify health, status or any indication that is important to be monitored. This probes may query information from the internet, verify the time, communicate with other applications, the possibilities are endless.
+
+jBlinky provides two Probe implementations:
+
+* `CCTrayProbe` - It fetches a Cruise Control Tray from a CI Server (like Jenkins) and verifies that the jobs are in a successful state. You can filter the jobs to make more specific verifications.
+* `TimeAlarmProbe` - It will verify the current time and if the current time matches the probe's given alarm time, it will trigger an IN_PROGRESS (usually yellow) notification.
+
+For more detailed information on the Probes and how to write and use your own, please go to the [[Probes page|Probes]].
+
 ## Devices
+
+Currently jBlinky supports two USB Light devices:
+
+1. Delcom Gen2 USB Light
+1. DreamCheeky WebMail Notifier
+
+For more details on this USB specifications or how to add and use your own specs, please go to the [[USB Devices page|USB-Devices]].
 
 ## Logging
 
 jBlinky uses the [SLF4J](http://www.slf4j.org/manual.html) to allow the implementor (you!) to decide what logging framework you want to use. 
 
-For more detailed information on how to integrate a logging framework in your project and start reading the guts of the jBlinky library, here's the [[jBlinky Logging page|Logging]].
+For more detailed information on how to integrate a logging framework in your project and start reading the guts of the jBlinky library, here's the [[Logging page|Logging]].
 
 On the other hand, if you are not interested on getting jBlinky internals on your console it's all right, SLF4J will default to NOP (No Operation) and you won't see any logs from the library, you are free to carry on!
  
